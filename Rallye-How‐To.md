@@ -27,6 +27,7 @@ Die Bilder für die Posts / Versionen der Rallye liegen auf clousi. Der Account 
 ---
 
 `404.html`: einfach das 404
+
 `about.markdown`: Hier steht aktuell nichts drin. Hier könnte man das Impressum reinschreiben
 
 `index.markdown`: Autogeneriert. Muss man nicht verändern.
