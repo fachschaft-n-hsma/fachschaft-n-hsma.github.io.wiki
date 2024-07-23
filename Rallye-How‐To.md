@@ -31,6 +31,7 @@ Die Bilder für die Posts / Versionen der Rallye liegen auf clousi. Der Account 
 
 ---
 ⚠️ `Gemfile`: ⚠️ Hier stehen die infows die Jekyll braucht. Bitte nichts ändern.
+
 ⚠️ Gemfile.lock⚠️ Hier stehen die Versionen der Pakages die Jekyll braucht. Auch nichts verändern.
 
 # Rallye bearbeiten
