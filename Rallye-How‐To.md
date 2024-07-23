@@ -21,12 +21,14 @@ Die Bilder für die Posts / Versionen der Rallye liegen auf clousi. Der Account 
 ## Aufbau des Repos
 
 `_posts` : Hier liegen die Versionen der Ralleys.
+
 `_config.yml`: Hier stehen basic-config sachen drin wie z.B der Titel der Website, d as theme usw.
 
 ---
 
 `404.html`: einfach das 404
 `about.markdown`: Hier steht aktuell nichts drin. Hier könnte man das Impressum reinschreiben
+
 `index.markdown`: Autogeneriert. Muss man nicht verändern.
 
 ---
