@@ -59,7 +59,8 @@ Unter dem Tab *Actions* in Github sseht ihr nun ob das Bauen der Website klappt 
 
 # Bilder
 
-Die Bilder sind auf Clousi gehostet. Hierfür habe ich eine Freigabe für die Bilder erstellt, bin mit dem Browser auf den Link der Freigabe pro Bild, habe den Link des Bildes kopiert und in Markdown eingefügt. So bekommt man die Bilder pratksich umsonst gehostet. Falls es hier irgendeine besser Alternative gibt mit der man das Bild als eigene Ressource in der URL bekommt (https://blablabla/img.png)(endung png), dann kann man natürlich auch die nehmen. Hauptsache sie ist öffentlich erreichbar (kein localhost obvisously).
+Die Bilder sind auf Clousi gehostet. Dafür einfach die gewünschten Bilder in Clousi einem Album hinzufügen. Anschließend unter dem Abschnitt *teilen* einen Freigabelink erzeugen. Kopiert euch den Freigabelink und öffnet ihn im Browser. Anschließend mit einem Rechtsklick auf das angezeigte Bild und hier *Bild in neuem Tab öffnen* auswählen. Wenn ihr das Bild dann in einem extra Browserfenster habt, könnt ihr diesen Link kopieren und in das entsprechende Rallye Dokument einfügen.
+So bekommt man die Bilder pratksich umsonst gehostet. Falls es hier irgendeine besser Alternative gibt mit der man das Bild als eigene Ressource in der URL bekommt (https://blablabla/img.png)(endung .png), dann kann man natürlich auch die nehmen. Hauptsache sie ist öffentlich erreichbar (kein localhost obviously).
 
 # Troubleshoot
 
